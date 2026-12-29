@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: cse-a-2026-2030-portal
+    runtime: node
+    plan: free
+    buildCommand: "echo 'Zero-dependency Node.js app — ready to run'"
+    startCommand: "node server.js"
+    healthCheckPath: /api/state
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+    # Attach a persistent disk (Starter plan+) so data/db.json survives redeploys/restarts.
+    # On Render Free plan, remove the `disk:` block below (note free tier filesystem resets on redeploy).
+    disk:
+      name: csea-portal-data
+      mountPath: /var/data
+      sizeGB: 1

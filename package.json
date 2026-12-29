@@ -1,0 +1,13 @@
+{
+  "name": "cse-a-portal",
+  "version": "1.0.0",
+  "description": "CSE A (Batch 2026-2030) Class Academic & Attendance Portal with Role-Based Host Permissions, Persistent Storage, and Real-Time Notifications",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
